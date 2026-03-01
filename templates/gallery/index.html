@@ -26,7 +26,7 @@
             margin: 0;
             padding: 0;
         }
-        /* Шапка по макету */
+        /* Шапка по макету: логотип слева, меню по центру, кнопка справа */
         .header {
             background-color: var(--color-dark);
             height: 100px;
@@ -35,8 +35,23 @@
             align-items: center;
             justify-content: space-between;
         }
+        .header-part {
+            flex: 1;
+            display: flex;
+            align-items: center;
+        }
+        .header-part--left {
+            justify-content: flex-start;
+        }
+        .header-part--center {
+            justify-content: center;
+        }
+        .header-part--right {
+            justify-content: flex-end;
+        }
         .header-logo {
             height: 64px;
+            width: 77px;
         }
         .header-nav {
             display: flex;
@@ -60,6 +75,8 @@
             padding: 12px 18px;
             border-radius: 4px;
             font-weight: 700;
+            text-decoration: none;
+            text-transform: uppercase;
         }
         .btn-login:hover {
             background-color: #e62e25;
@@ -168,14 +185,20 @@
     </style>
 </head>
 <body>
-    <!-- Шапка -->
+    <!-- Шапка: логотип слева, меню по центру, кнопка справа -->
     <header class="header">
-        <img src="{% static 'images/nasa-logo.svg' %}" alt="NASA" class="header-logo" onerror="this.style.display='none'">
-        <nav class="header-nav">
-            <a href="#advantages">Преимущества</a>
-            <a href="#photos">фотографии</a>
+        <div class="header-part header-part--left">
+            <img src="{% static 'images/nasa-logo.svg' %}" alt="NASA" class="header-logo">
+        </div>
+        <div class="header-part header-part--center">
+            <nav class="header-nav">
+                <a href="#advantages">Преимущества</a>
+                <a href="#photos">фотографии</a>
+            </nav>
+        </div>
+        <div class="header-part header-part--right">
             <a href="#" class="btn-login">Вход</a>
-        </nav>
+        </div>
     </header>
 
     <!-- Hero -->
