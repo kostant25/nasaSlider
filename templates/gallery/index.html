@@ -84,7 +84,7 @@
         }
         /* Первый блок */
         .hero {
-            padding: 90px 150px;
+            padding: 90px 150px 0 150px;
             text-align: center;
         }
         .hero h1 {
@@ -100,6 +100,42 @@
             letter-spacing: 0.02em;
             max-width: 751px;
             margin: 0 auto 90px;
+        }
+
+        .advantages {
+            padding: 0 150px 90px 150px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .advantages__list {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .advantages__row {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+        }
+
+        .advantages__item {
+            margin: 0 30px;
+            text-align: center;
+            padding: 10px;
+            width: 263px;
+            height: 200px;
+        }
+
+        .advantages__item img {
+            margin-bottom: 30px;
+        }
+
+        .advantages__item p {
+            margin: 0;
         }
         /* Слайдер */
         .slider-section {
@@ -208,7 +244,31 @@
     </section>
 
     <!-- Преимущества (якорь) -->
-    <section id="advantages" class="py-5"></section>
+    <section id="advantages" class="advantages">
+        <img src="{% static 'images/Photo.png' %}" alt="Photo">
+        <div class="advantages__list">
+            <div class="advantages__row">
+                <div class="advantages__item">
+                    <img src="{% static 'images/icon1.png' %}" alt="">
+                    <p>Спейс шаттлы —пилотируемые корабли</p>
+                </div>
+                <div class="advantages__item">
+                    <img src="{% static 'images/icon2.png' %}" alt="">
+                    <p>Лучшее телескопическое оборудование</p>
+                </div>
+            </div>
+            <div class="advantages__row">
+                <div class="advantages__item">
+                    <img src="{% static 'images/icon3.png' %}" alt="">
+                    <p>Исследовательские станции на Луне — шаг к новым открытиям!</p>
+                </div>
+                <div class="advantages__item">
+                    <img src="{% static 'images/icon4.png' %}" alt="">
+                    <p>Золотая медаль по научным исследованиям</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
     <!-- Слайдер фотографий -->
     <section class="slider-section" id="photos">
